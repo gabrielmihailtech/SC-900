@@ -14,7 +14,9 @@ It uses signals such as:
 
 Based on these signals, Microsoft Entra ID decides whether to allow, block or restrict access.
 
-Authentication strengths can require specific authentication methods for sensitive resources.
+***Authentication strengths***
+
+can require specific authentication methods for sensitive resources.
 
 ---
 
