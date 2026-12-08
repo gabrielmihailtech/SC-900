@@ -14,7 +14,15 @@ Main capabilities:
 These capabilities support Zero Trust and the principle of least privilege.
 
 ---
+## Lifecycle Workflows
 
+Lifecycle Workflows automate tasks when employees join, move within,
+or leave an organization (Joiner, Mover, Leaver).
+
+Examples: add a new employee to a standard group during onboarding
+or remove group memberships during offboarding.
+
+---
 ## Access Reviews
 
 Access reviews regularly verify whether users still require access to:
@@ -32,7 +40,12 @@ Unnecessary access can then be removed.
 
 Entitlement management automates how users request, receive and lose access to organizational resources.
 
-Resources can be grouped into access packages containing applications, groups and sites.
+An access package bundles resources such as groups, applications,
+and SharePoint sites.
+
+Entitlement Management manages access packages. A policy can define
+who can request the package, who approves the request, and when
+access expires.
 
 ---
 
@@ -47,7 +60,9 @@ It provides:
 - Approval requirements
 - MFA requirements
 - Activity monitoring
-
+- 
+PIM supports least privilege by letting users activate a privileged
+role only when needed and for a limited time.
 ---
 
 ## Identity Protection
