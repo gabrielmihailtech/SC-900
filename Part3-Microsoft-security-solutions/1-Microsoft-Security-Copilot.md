@@ -21,7 +21,13 @@ Security Copilot integrates with Microsoft products such as:
 - Microsoft Defender XDR
 - Microsoft Sentinel
 
-It can also connect to non-Microsoft solutions through plugins.
+***Plugins***
+
+Connects Security Copilot to data or capabilities from Microsoft or third-party products. Example: the Microsoft Sentinel plugin lets Copilot use Sentinel incident data
+
+***Standalone vs. embedded:***
+
+Standalone means using the dedicated Security Copilot portal; embedded means using Copilot inside another product, such as the Microsoft Defender portal.
 
 ---
 
@@ -36,6 +42,10 @@ An effective prompt should contain:
 - **Expectations** – the required response format
 - **Source** – the data or plugins it should use
 
+  
+***Promptbook:***
+
+A reusable sequence of prompts for a task, such as investigating an incident. A prompt is one request; a promptbook runs several related requests in sequence.
 ---
 
 ## Prompt Processing
@@ -47,7 +57,9 @@ Security Copilot:
 3. Processes the request using AI models.
 4. Generates a response for the analyst.
 
-The process log shows how the response was generated and which sources were used.
+***The process log***
+
+shows how the response was generated and which sources were used.
 
 ---
 
