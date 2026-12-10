@@ -46,6 +46,7 @@ An effective prompt should contain:
 ***Promptbook:***
 
 A reusable sequence of prompts for a task, such as investigating an incident. A prompt is one request; a promptbook runs several related requests in sequence.
+
 ---
 
 ## Prompt Processing
