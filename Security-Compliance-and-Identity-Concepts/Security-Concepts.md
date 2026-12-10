@@ -1,7 +1,7 @@
 SC-900 - Part 1: Security, Compliance & Identity Concepts
 -----
 **Shared Responsibility Model
-
+---
 
 Responsibility for security is shared between the customer and the cloud provider as follow:
 
@@ -15,6 +15,7 @@ SaaS: Provider manages most infrastructure, customer remains responsible for dat
 
 -----
 **Defense in Depth
+---
 
 Layered security approach designed to protect systems and data.
 
@@ -32,6 +33,7 @@ Data Protection
 
 -----
 **CIA Triad
+---
 
 Three core security objectives:
 
@@ -43,6 +45,7 @@ Availability → ensure systems and data remain accessible.
 
 -----
 **Zero Trust
+---
 
 Security model based on principle:
 Never trust, always verify.
@@ -57,8 +60,9 @@ Assume Breach
 
 ----
 **Encryption vs Hashing
+---
 
-Encryption:
+**Encryption:
 
 Reversible process.
 
@@ -66,7 +70,7 @@ Protects data at rest and in transit.
 
 Uses keys.
 
-Hashing:
+**Hashing:
 
 One-way process.
 
@@ -76,8 +80,9 @@ Commonly combined with salting.
 
 ----
 **Governance, Risk & Compliance (GRC)
+---
 
-Governance:
+**Governance:
 
 Policies and security direction of an organization
 
