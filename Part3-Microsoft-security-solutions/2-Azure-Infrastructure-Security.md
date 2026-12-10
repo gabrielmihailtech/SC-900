@@ -9,6 +9,11 @@ Tiers:
 - DDoS Network Protection
 - DDoS IP Protection
 
+
+ ***Azure DDoS Protection:***
+
+ Helps keep services available when an attack floods them with traffic from many sources.
+
 ---
 
 ## Azure Firewall
@@ -22,6 +27,10 @@ Available SKUs:
 - Premium
 
 Azure Firewall Manager provides centralized management.
+
+***Azure Firewall:***
+
+Allows or blocks network traffic based on configured rules.
 
 ---
 
