@@ -5,13 +5,13 @@ SC-900 - Part 1: Security, Compliance & Identity Concepts
 
 Responsibility for security is shared between the customer and the cloud provider as follow:
 
-On-Premises: Customer responsible for everything. (physical infrastructure, network, OS, apps, ID & access, Data)
+- On-Premises: Customer responsible for everything. (physical infrastructure, network, OS, apps, ID & access, Data)
 
-IaaS: Shared responsibility.
+- IaaS: Shared responsibility.
 
-PaaS: More responsibility shifted to provider. Only apps, ID & access, data for customer.
+- PaaS: More responsibility shifted to provider. Only apps, ID & access, data for customer.
 
-SaaS: Provider manages most infrastructure, customer remains responsible for data, identities and access.
+- SaaS: Provider manages most infrastructure, customer remains responsible for data, identities and access.
 
 -----
 **Defense in Depth
@@ -21,15 +21,15 @@ Layered security approach designed to protect systems and data.
 
 Common layers:
 
-Physical Security
+- Physical Security
 
-Identity & Access
+- Identity & Access
 
-Network Security
+- Network Security
 
-Applications
+- Applications
 
-Data Protection
+- Data Protection
 
 -----
 **CIA Triad
@@ -37,11 +37,11 @@ Data Protection
 
 Three core security objectives:
 
-Confidentiality → protect information from unauthorized access.
+- Confidentiality → protect information from unauthorized access.
 
-Integrity → ensure information remains accurate and unmodified.
+- Integrity → ensure information remains accurate and unmodified.
 
-Availability → ensure systems and data remain accessible.
+- Availability → ensure systems and data remain accessible.
 
 -----
 **Zero Trust
@@ -52,11 +52,11 @@ Never trust, always verify.
 
 Three principles:
 
-Verify Explicitly
+- Verify Explicitly
 
-Use Least Privilege
+- Use Least Privilege
 
-Assume Breach
+- Assume Breach
 
 ----
 **Encryption vs Hashing
@@ -64,19 +64,19 @@ Assume Breach
 
 **Encryption:
 
-Reversible process.
+- Reversible process.
 
-Protects data at rest and in transit.
+- Protects data at rest and in transit.
 
-Uses keys.
+- Uses keys.
 
 **Hashing:
 
-One-way process.
+- One-way process.
 
-Used for password storage.
+- Used for password storage.
 
-Commonly combined with salting.
+- Commonly combined with salting.
 
 ----
 **Governance, Risk & Compliance (GRC)
@@ -84,15 +84,15 @@ Commonly combined with salting.
 
 **Governance:
 
-Policies and security direction of an organization
+- Policies and security direction of an organization
 
 **Risk Management:
 
-Identify, assess and reduce risks.
+- Identify, assess and reduce risks.
 
 **Compliance:
 
-Meeting legal, regulatory and industry requirements.
+- Meeting legal, regulatory and industry requirements.
 
 ----
 **Key Takeaways:
