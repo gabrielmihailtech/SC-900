@@ -16,22 +16,22 @@ It helps organizations:
 ## Identity Types
 
 ### User Identities
-Represent people such as employees, administrators and external users.
+- Represent people such as employees, administrators and external users.
 
 ### Workload Identities
-Represent applications, services and automation processes.
+- Represent applications, services and automation processes.
 
 ### Device Identities
-Represent devices registered with or joined to Microsoft Entra ID.
+- Represent devices registered with or joined to Microsoft Entra ID.
 
 ### Agent Identities
-Represent AI agents that access applications, data and services.
+- Represent AI agents that access applications, data and services.
 
 ---
 
 ## Microsoft Entra Agent ID
 
-Provides dedicated identity and access management for AI agents.
+- Provides dedicated identity and access management for AI agents.
 
 It helps control:
 
@@ -43,9 +43,9 @@ It helps control:
 
 ## Hybrid Identity
 
-Connects on-premises identities with Microsoft Entra ID.
+- Connects on-premises identities with Microsoft Entra ID.
 
-Microsoft Entra Cloud Sync can synchronize identities from on-premises Active Directory to the cloud.
+- Microsoft Entra Cloud Sync can synchronize identities from on-premises Active Directory to the cloud.
 
 ---
 
