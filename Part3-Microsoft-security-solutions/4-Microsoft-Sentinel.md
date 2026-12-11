@@ -52,7 +52,24 @@ The Content Hub provides ready-to-use security content, including:
 - Automation playbooks
 
 ---
+## Key Sentinel Terms
 
+ ***Playbook:***
+
+-   A workflow that automates a response action, such as notifying the on-call analyst when a high-severity incident is created.
+  
+ ***Data connector:***
+
+- Brings security data from a source, such as firewall logs, into Microsoft Sentinel.
+  
+ ***Incident:***
+
+- An investigation record that can group related alerts so analysts can review them together.
+  
+***KQL (Kusto Query Language):***
+
+- The language used to search and analyze collected logs, for example to find failed sign-ins in the last 24 hours.
+---
 ## AI and Machine Learning
 
 Microsoft Sentinel uses AI and machine learning to:
