@@ -28,9 +28,7 @@ Available SKUs:
 
 Azure Firewall Manager provides centralized management.
 
-***Azure Firewall:***
-
-Allows or blocks network traffic based on configured rules.
+Azure Firewall can allow outbound web traffic only to approved domain names.
 
 ---
 
@@ -49,11 +47,10 @@ WAF works with services such as Azure Application Gateway and Azure Front Door.
 
 Azure Virtual Networks provide private networking and segmentation through:
 
-- Subnets
-- VNet peering
-- Network Security Groups
-- Azure Firewall
-
+- **Subnets** divide a virtual network into smaller segments.
+- **VNet peering** connects separate virtual networks.
+- **NSGs and Azure Firewall** control which traffic is allowed between network segments.
+  
 Segmentation supports defense-in-depth and Zero Trust.
 
 ---
@@ -66,6 +63,8 @@ NSGs filter inbound and outbound traffic using rules based on:
 - Port
 - Protocol
 
+NSGs can be applied to a subnet or a network interface. They do not filter traffic by domain name.
+
 Application Security Groups organize virtual machines by application role.
 
 ---
@@ -76,8 +75,7 @@ Provides secure RDP and SSH access to Azure virtual machines through the Azure p
 
 Benefits:
 
-- No public IP address required
-- No exposed RDP or SSH ports
+- The target VM does not need a public IP address or RDP/SSH ports exposed directly to the internet.
 - Connections are protected using TLS
 
 ---
