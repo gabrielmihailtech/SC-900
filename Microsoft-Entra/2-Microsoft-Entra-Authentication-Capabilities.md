@@ -12,7 +12,11 @@ Microsoft Entra ID supports several authentication methods:
 - Microsoft Authenticator
 - Certificate-based authentication
 
-Passwordless and phishing-resistant methods provide stronger protection, especially against phishing and AI-driven attacks.
+*****Passwordless*** means signing in without a password. It does not automatically mean phishing-resistant.
+
+*****Phishing-resistant methods*** include Windows Hello for Business, FIDO2 passkeys and security keys, and certificate-based authentication.
+
+*****MFA example:*** A password (something you know) plus an Authenticator push approval on a registered phone (something you have). This is MFA, but it is not phishing-resistant.
 
 ---
 
@@ -38,7 +42,9 @@ Benefits:
 - Reduced IT workload and costs
 - Improved user productivity
 
-Microsoft Entra also provides AI-powered account recovery for users who lose access to all registered authentication methods.
+*****SSPR:*** Users verify their identity using registered methods allowed by the SSPR policy, then set a new password.
+
+*****High-assurance account recovery:*** A separate process that can use Microsoft Entra Verified ID to verify identity when registered authentication methods are no longer available.
 
 ---
 
@@ -46,10 +52,10 @@ Microsoft Entra also provides AI-powered account recovery for users who lose acc
 
 Microsoft Entra Password Protection blocks weak and commonly used passwords through:
 
-- Global banned password lists
-- Custom banned password lists
-- Password normalization
-- Fuzzy matching for common variations
+- **Global banned password list:** Microsoft maintains it to identify common weak terms.
+- **Custom banned password list:** The organization adds terms specific to it, such as its company name.
+- **Normalization:** Standardizes the password before comparison, for example by converting it to lowercase.
+- **Fuzzy matching:** Detects close variants of a banned term, for example when one letter is missing.
 
 ---
 
