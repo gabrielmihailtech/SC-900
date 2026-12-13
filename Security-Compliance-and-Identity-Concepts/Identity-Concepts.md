@@ -22,10 +22,10 @@ applications and data from multiple locations and devices.
 
 Identity management is based on:
 
-- Administration
-- Authentication
-- Authorization
-- Auditing
+- **Administration:** Creates, updates, and removes identities and manages access assignments.
+- **Authentication:** Verifies who the user is.
+- **Authorization:** Determines what the user is allowed to access or do.
+- **Auditing:** Records and reviews sign-ins and access activity.
 
 ---
 
@@ -35,13 +35,15 @@ Identity providers (IdP) centralize authentication and identity management.
 
 Examples:
 - Microsoft Entra ID
-- Active Directory Domain Services (AD DS)
+
 
 Functions:
 - Authenticate users
 - Manage identities
 - Issue security tokens
 - Enable Single Sign-On (SSO)
+
+After authentication, an identity provider can issue a security token that an application trusts, so the application does not need to verify the user's password itself.
 
 ---
 
@@ -61,6 +63,9 @@ Benefits:
 ### Active Directory Domain Services (AD DS)
 Traditional on-premises directory service used for managing users, groups and devices.
 
+Examples:
+- Active Directory Domain Services (AD DS)
+
 ### Microsoft Entra ID
 Cloud-based identity and access management platform.
 
@@ -70,7 +75,10 @@ Cloud-based identity and access management platform.
 
 ## Federation
 
-Federation allows users to access resources across trusted organizations without creating separate accounts.
+Federation allows users to access resources across trusted organizations without needing a separate password from the resource organization.
+Federation is a trust relationship that lets one organization accept authentication from another organization's identity provider.
+
+Example: A supplier signs in with their own work account to access a partner's application.
 
 ---
 
