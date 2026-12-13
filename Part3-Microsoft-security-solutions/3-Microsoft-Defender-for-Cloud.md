@@ -32,6 +32,12 @@ It includes:
 - Attack path analysis
 - Regulatory compliance monitoring
 
+*****Foundational CSPM:*** Provides free baseline security assessments, recommendations, and secure score.
+
+*****Defender CSPM:*** Adds advanced capabilities such as attack path analysis and risk prioritization.
+
+*****Secure score:*** Summarizes cloud security posture and helps track improvement as scored recommendations are addressed.
+
 ### Cloud Workload Protection Platform (CWPP)
 
 CWPP provides threat protection for cloud workloads such as:
@@ -46,13 +52,13 @@ Protection is enabled through Microsoft Defender plans.
 
 ---
 
-## Security Policies and Standards
+## Security Policies, Standards and Recommendations
 
 Security policies define the requirements that cloud resources should follow.
 
 Security standards group security controls based on frameworks and organizational requirements.
 
-Defender for Cloud evaluates resources and generates recommendations when security weaknesses or misconfigurations are detected.
+Defender for Cloud assesses resources against security standards, such as the Microsoft Cloud Security Benchmark (MCSB). A security recommendation identifies an issue, shows the affected resources, and provides steps to fix it.
 
 ---
 
@@ -73,6 +79,6 @@ Defender for Cloud protects generative AI workloads through:
 - Its three pillars are DevSecOps, CSPM and CWPP.
 - CSPM identifies risks, misconfigurations and attack paths.
 - CWPP protects cloud workloads through Microsoft Defender plans.
-- Security policies and standards generate recommendations.
+- Policies and standards define what resources should comply with. Defender for Cloud evaluates those resources and generates recommendations that explain what to fix.
 - DevSecOps introduces security into development processes.
 - AI security capabilities protect generative AI workloads.
