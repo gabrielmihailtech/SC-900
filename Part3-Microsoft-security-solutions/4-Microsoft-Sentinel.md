@@ -57,6 +57,14 @@ The Content Hub provides ready-to-use security content, including:
  ***Playbook:***
 
 -   A workflow that automates a response action, such as notifying the on-call analyst when a high-severity incident is created.
+
+***Analytics rule:*** 
+
+- Looks for suspicious patterns in collected data and generates an alert when the detection criteria are met.
+  
+***Automation rule:*** 
+
+- Defines when an automatic response should happen and what action to take, such as assigning an incident owner or running a playbook.
   
  ***Data connector:***
 
