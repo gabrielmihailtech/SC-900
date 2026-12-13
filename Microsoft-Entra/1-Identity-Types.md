@@ -21,11 +21,11 @@ It helps organizations:
 ### Workload Identities
 - Represent applications, services and automation processes.
 
-***Service principal:*** Represents an application in a Microsoft Entra tenant and can be granted permissions to access resources.
+*****Service principal:*** Represents an application in a Microsoft Entra tenant and can be granted permissions to access resources.
 
-***Managed identity:*** A type of service principal whose credentials are managed by Azure, so developers do not need to store a secret in the application.
+*****Managed identity:*** A type of service principal whose credentials are managed by Azure, so developers do not need to store a secret in the application.
 
-***Example:*** An Azure VM uses a managed identity to access Azure Key Vault without storing credentials in its code.
+*****Example:*** An Azure VM uses a managed identity to access Azure Key Vault without storing credentials in its code.
 
 ### Device Identities
 - Represent devices registered with or joined to Microsoft Entra ID.
@@ -53,7 +53,7 @@ It helps control:
 
 - Microsoft Entra Cloud Sync can synchronize identities from on-premises Active Directory to the cloud.
 
-***Example:*** An employee's on-premises Active Directory account is synchronized to Microsoft Entra ID so they can use the same work identity for an internal file server and Microsoft 365.
+*****Example:*** An employee's on-premises Active Directory account is synchronized to Microsoft Entra ID so they can use the same work identity for an internal file server and Microsoft 365.
 
 ---
 
