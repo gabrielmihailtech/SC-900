@@ -21,9 +21,9 @@ Security Copilot integrates with Microsoft products such as:
 - Microsoft Defender XDR
 - Microsoft Sentinel
 
-***Plugins***
+***Plugin***
 
-Connects Security Copilot to data or capabilities from Microsoft or third-party products. Example: the Microsoft Sentinel plugin lets Copilot use Sentinel incident data
+Connects Security Copilot to data or capabilities from Microsoft or third-party products. Example: in the standalone portal, the Microsoft Sentinel plugin lets Copilot use Sentinel incident data
 
 ***Standalone vs. embedded:***
 
@@ -68,7 +68,7 @@ shows how the response was generated and which sources were used.
 
 Security Copilot protects organizational data and provides transparency through its process log.
 
-This allows analysts to verify the sources and validity of generated information.
+The process log shows the actions taken and sources used to generate a response. Analysts should check the response against the original evidence before acting on it.
 
 ---
 
