@@ -2,7 +2,7 @@
 
 ## Overview
 
-Microsoft Defender XDR is an integrated security platform that protects identities, endpoints, applications, email and cloud services.
+Microsoft Defender XDR (Extended Detection and Response) combines signals from endpoints, identities, email, collaboration tools, and cloud apps to detect, investigate, and respond to threats across those areas.
 
 It combines security information from multiple Microsoft Defender products to detect and respond to sophisticated attacks.
 
@@ -30,7 +30,7 @@ Detects identity-based threats involving on-premises Active Directory.
 
 Identifies, assesses and prioritizes vulnerabilities and security weaknesses.
 
-### Defender Threat Intelligence
+### Microsoft Threat Intelligence
 
 Provides information about threat actors, attack methods and malicious infrastructure.
 
@@ -40,9 +40,8 @@ Provides information about threat actors, attack methods and malicious infrastru
 
 Microsoft Defender XDR provides cross-product capabilities such as:
 
-- Automatic threat response
-- Automatic attack disruption
-- Self-healing for compromised assets
+- Automated Investigation and Response (AIR): Investigates alerts and can recommend or take remediation actions, depending on the automation settings.
+- Automatic attack disruption: Takes containment actions during an ongoing attack to limit its spread.
 - Unified incident investigation
 - Correlation of alerts from different services
 
