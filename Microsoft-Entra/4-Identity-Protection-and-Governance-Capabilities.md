@@ -60,7 +60,7 @@ It provides:
 - Approval requirements
 - MFA requirements
 - Activity monitoring
-- 
+  
 PIM supports least privilege by letting users activate a privileged
 role only when needed and for a limited time.
 ---
@@ -69,11 +69,15 @@ role only when needed and for a limited time.
 
 Microsoft Entra ID Protection detects, investigates and remediates identity-related risks.
 
-Examples:
+- ***User risk:*** The likelihood that the account itself is compromised.
+ 
+  Example: The user's credentials are found in a leak.
+  
+- ***Sign-in risk:*** The likelihood that a specific sign-in was not made by the legitimate user.
 
-- Risky users
-- Risky sign-ins
-- Compromised credentials
+  Example: A sign-in has unfamiliar properties.
+  
+- ***ID Protection detects and evaluates the risk. Conditional Access uses that risk to enforce a policy***, such as requiring MFA for a risky sign-in.
 
 ---
 
@@ -108,7 +112,7 @@ This helps security teams investigate identity risks and manage security operati
 ## Key Takeaways
 
 - Identity Governance manages identities and access throughout their lifecycle.
-- Access reviews remove unnecessary access.
+- Access reviews check whether existing access is still needed. Access can be removed based on the review results.
 - Entitlement management automates access requests and assignments.
 - PIM provides controlled, temporary privileged access.
 - Identity Protection detects and remediates identity risks.
