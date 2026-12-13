@@ -62,7 +62,7 @@ Three principles:
 
 - Assume Breach
 
- ***Zero Trust pillars:***
+ *****Zero Trust pillars:***
  
  Identities, endpoints, applications, data, infrastructure, networks, and visibility, automation, and orchestration.
 
@@ -104,11 +104,17 @@ Three principles:
 
 - Meeting legal, regulatory and industry requirements.
 
-****Data residency:** Where data is geographically stored or processed.
+*****Data residency:*** 
 
-****Data sovereignty:** Which jurisdiction's laws apply to the data.
+- Where data is geographically stored or processed.
 
-****Data privacy:** How personal data is collected, used, shared, and protected.
+*****Data sovereignty:*** 
+
+- Which jurisdiction's laws apply to the data.
+
+*****Data privacy:*** 
+
+- How personal data is collected, used, shared, and protected.
 
 ----
 ## Key Takeaways:
